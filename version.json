@@ -1,8 +1,8 @@
 {
-  "version": "1.9.12",
-  "note": "- 拍舌象/药盒排雷/读化验单三个按钮从输入工具行撤除，统一收进「附件」弹层菜单（含从相册/文件上传），手机与桌面工具行只留症状库、附件、联网与语音发送，不再出现截断与拥挤\n- 弹层菜单单列大触达面积，选中场景后弹出单行操作条（拍照/相册），点外部或按 Esc 收起\n- 仅前端交互调整，主题与样式不变",
-  "url": "https://github.com/jingrongx/jingfangjia-ai-releases/releases/download/v1.9.12/dist.zip",
-  "apkUrl": "https://gitee.com/xujingrong/jingfangjia-ai-releases/releases/download/v1.9.12/JingFangJia-AI-v1.9.12.apk",
+  "version": "1.9.13",
+  "note": "修复时间线串日期：每条消息卡片顶部现在始终显示真实发言时间（当天/跨日/跨年一眼可辨）；AI 会收到每条患者发言的准确时间戳，并按时间线铁律逐条核对，不再把 12/4、12/7、12/9 的症状串到同一天。\n历史档案会在登录后自动按真实发言时间重建摘要与总病历；也可在「家人档案 → 长期记忆」点「重建时间线」手动重建（首次会调用少量 AI 归纳）。\n重新生成/编辑重发保留原发言时间，不再把旧回答或旧日期喂回模型；档案日期改用本地日期，修复凌晨 0-8 点记成前一天；分享页与导出记录显示绝对时间。本版为纯 JS 热更新，无需重装 APK。",
+  "url": "https://github.com/jingrongx/jingfangjia-ai-releases/releases/download/v1.9.13/dist.zip",
+  "apkUrl": "https://gitee.com/xujingrong/jingfangjia-ai-releases/releases/download/v1.9.13/JingFangJia-AI-v1.9.13.apk",
   "rollout": 100,
   "minNative": "1.9.01"
 }
