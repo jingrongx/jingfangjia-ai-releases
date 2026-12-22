@@ -1,8 +1,8 @@
 {
-  "version": "1.9.14",
-  "note": "1. 更新与下载中心支持显式切换线路（默认 Gitee 国内直链，可选 GitHub 官方源），并新增一键复制直链与下载进度反馈。\n2. 三端适配：网页端不再提示“非原生环境”，可直接查看最新版本并选择线路下载 APK；iOS 端提供“添加到主屏幕”引导且不再误弹安卓横幅。\n3. 修复 Web 端下载探测把 404 误判为可用的问题（改为通过公开 API 精确校验附件存在性）；修复 kkgithub 镜像拼接错误并清理失效节点；内置默认 APK 模板统一为 Gitee。\n4. 修复 APK 内「网络检测」误报部分节点失败的问题：原生端改走 CapacitorHttp 且 HEAD 失败自动回退 GET，新增 Gitee / GitHub 更新源检测，可选海外节点标注“不影响使用”。\n5. 优化构建分包（Vite manualChunks）：主 JS 包体积从 2.63MB 降至 863KB（gzip 780KB → 277KB），显著提升首屏加载与热更新速度。\n6. 安全与合规：关于页更新日志改用纯文本安全渲染；统一健康咨询记录等规范文案；修复 gitee-post-release 默认代理端口不一致问题。",
-  "url": "https://github.com/jingrongx/jingfangjia-ai-releases/releases/download/v1.9.14/dist.zip",
-  "apkUrl": "https://gitee.com/xujingrong/jingfangjia-ai-releases/releases/download/v1.9.14/JingFangJia-AI-v1.9.14.apk",
+  "version": "1.9.16",
+  "note": "1. 核心弹层移动端 Bottom Sheet 化：系统设置、家人健康档案、导出摘要与更新/关于弹窗统一升级为底部抽屉，支持点击蒙层关闭、顶部抓手条与底部安全区避让。\n2. 侧栏抽屉手感升级：补充遮罩淡入动效、手机端右圆角（rounded-r-2xl）、阻尼缓动曲线与 overscroll 防穿透滚动。\n3. 命令面板移动端适配：贴合顶部安全区避免软键盘遮挡，隐藏桌面端键盘指引释放可视空间。\n4. 防误触与防缩放：手机端输入框统一最小 16px 字号，彻底避免 iOS Safari 聚焦输入时页面自动放大。",
+  "url": "https://github.com/jingrongx/jingfangjia-ai-releases/releases/download/v1.9.16/dist.zip",
+  "apkUrl": "https://gitee.com/xujingrong/jingfangjia-ai-releases/releases/download/v1.9.16/JingFangJia-AI-v1.9.16.apk",
   "rollout": 100,
   "minNative": "1.9.01"
 }
