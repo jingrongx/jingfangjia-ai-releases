@@ -1,8 +1,8 @@
 {
-  "version": "1.9.13",
-  "note": "修复时间线串日期：每条消息卡片顶部现在始终显示真实发言时间（当天/跨日/跨年一眼可辨）；AI 会收到每条患者发言的准确时间戳，并按时间线铁律逐条核对，不再把 12/4、12/7、12/9 的症状串到同一天。\n历史档案会在登录后自动按真实发言时间重建摘要与总病历；也可在「家人档案 → 长期记忆」点「重建时间线」手动重建（首次会调用少量 AI 归纳）。\n重新生成/编辑重发保留原发言时间，不再把旧回答或旧日期喂回模型；档案日期改用本地日期，修复凌晨 0-8 点记成前一天；分享页与导出记录显示绝对时间。本版为纯 JS 热更新，无需重装 APK。",
-  "url": "https://github.com/jingrongx/jingfangjia-ai-releases/releases/download/v1.9.13/dist.zip",
-  "apkUrl": "https://gitee.com/xujingrong/jingfangjia-ai-releases/releases/download/v1.9.13/JingFangJia-AI-v1.9.13.apk",
+  "version": "1.9.14",
+  "note": "1. 更新与下载中心支持显式切换线路（默认 Gitee 国内直链，可选 GitHub 官方源），并新增一键复制直链与下载进度反馈。\n2. 三端适配：网页端不再提示“非原生环境”，可直接查看最新版本并选择线路下载 APK；iOS 端提供“添加到主屏幕”引导且不再误弹安卓横幅。\n3. 修复 Web 端下载探测把 404 误判为可用的问题（改为通过公开 API 精确校验附件存在性）；修复 kkgithub 镜像拼接错误并清理失效节点；内置默认 APK 模板统一为 Gitee。\n4. 修复 APK 内「网络检测」误报部分节点失败的问题：原生端改走 CapacitorHttp 且 HEAD 失败自动回退 GET，新增 Gitee / GitHub 更新源检测，可选海外节点标注“不影响使用”。\n5. 优化构建分包（Vite manualChunks）：主 JS 包体积从 2.63MB 降至 863KB（gzip 780KB → 277KB），显著提升首屏加载与热更新速度。\n6. 安全与合规：关于页更新日志改用纯文本安全渲染；统一健康咨询记录等规范文案；修复 gitee-post-release 默认代理端口不一致问题。",
+  "url": "https://github.com/jingrongx/jingfangjia-ai-releases/releases/download/v1.9.14/dist.zip",
+  "apkUrl": "https://gitee.com/xujingrong/jingfangjia-ai-releases/releases/download/v1.9.14/JingFangJia-AI-v1.9.14.apk",
   "rollout": 100,
   "minNative": "1.9.01"
 }
