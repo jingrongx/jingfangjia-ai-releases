@@ -1,8 +1,8 @@
 {
-  "version": "1.9.16",
-  "note": "1. 核心弹层移动端 Bottom Sheet 化：系统设置、家人健康档案、导出摘要与更新/关于弹窗统一升级为底部抽屉，支持点击蒙层关闭、顶部抓手条与底部安全区避让。\n2. 侧栏抽屉手感升级：补充遮罩淡入动效、手机端右圆角（rounded-r-2xl）、阻尼缓动曲线与 overscroll 防穿透滚动。\n3. 命令面板移动端适配：贴合顶部安全区避免软键盘遮挡，隐藏桌面端键盘指引释放可视空间。\n4. 防误触与防缩放：手机端输入框统一最小 16px 字号，彻底避免 iOS Safari 聚焦输入时页面自动放大。",
-  "url": "https://github.com/jingrongx/jingfangjia-ai-releases/releases/download/v1.9.16/dist.zip",
-  "apkUrl": "https://gitee.com/xujingrong/jingfangjia-ai-releases/releases/download/v1.9.16/JingFangJia-AI-v1.9.16.apk",
+  "version": "1.9.17",
+  "note": "1. 移动端会话消息卡片重塑：AI 消息手机端改用气泡内“小徽标 + 经方家AI + 发言时间”一体头栏，释放整屏阅读宽度；去掉双重外边距；“用后体感”反馈默认收起为单行紧凑胶囊条，点击“+ 反应”再展开标签。\n2. 操作栏清晰易点：修复用户深色气泡底部“朗读/复制”图标误用深灰导致看不见的问题；底部操作栏在手机端也显示清晰文字标签（追问/重试/朗读/复制/卡片）。\n3. 语音播报符号清洗升级：全面过滤 Emoji、HTML 实体（修复 &amp; 被还原成 &）、::: 残留块、箭头/数学符号、范围波浪号与带圈数字，常用单位（g/mg/ml/℃/%）转为自然中文，避免念出英文符号。\n4. 档案历史校正改为静默后台运行：移除全部 Toast 刷屏提示，并修复已完成迁移档案仍因旧摘要缺 sessionId 而重复触发重建的 Bug；对话更新后仍自动在后台同步档案。",
+  "url": "https://github.com/jingrongx/jingfangjia-ai-releases/releases/download/v1.9.17/dist.zip",
+  "apkUrl": "https://gitee.com/xujingrong/jingfangjia-ai-releases/releases/download/v1.9.17/JingFangJia-AI-v1.9.17.apk",
   "rollout": 100,
   "minNative": "1.9.01"
 }
