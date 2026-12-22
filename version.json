@@ -1,8 +1,8 @@
 {
-  "version": "1.9.17",
-  "note": "1. 移动端会话消息卡片重塑：AI 消息手机端改用气泡内“小徽标 + 经方家AI + 发言时间”一体头栏，释放整屏阅读宽度；去掉双重外边距；“用后体感”反馈默认收起为单行紧凑胶囊条，点击“+ 反应”再展开标签。\n2. 操作栏清晰易点：修复用户深色气泡底部“朗读/复制”图标误用深灰导致看不见的问题；底部操作栏在手机端也显示清晰文字标签（追问/重试/朗读/复制/卡片）。\n3. 语音播报符号清洗升级：全面过滤 Emoji、HTML 实体（修复 &amp; 被还原成 &）、::: 残留块、箭头/数学符号、范围波浪号与带圈数字，常用单位（g/mg/ml/℃/%）转为自然中文，避免念出英文符号。\n4. 档案历史校正改为静默后台运行：移除全部 Toast 刷屏提示，并修复已完成迁移档案仍因旧摘要缺 sessionId 而重复触发重建的 Bug；对话更新后仍自动在后台同步档案。",
-  "url": "https://github.com/jingrongx/jingfangjia-ai-releases/releases/download/v1.9.17/dist.zip",
-  "apkUrl": "https://gitee.com/xujingrong/jingfangjia-ai-releases/releases/download/v1.9.17/JingFangJia-AI-v1.9.17.apk",
-  "rollout": 100,
-  "minNative": "1.9.01"
+    "version":  "1.9.18",
+    "note":  "1. 应用内定时自动更新：启动后首检 + 每 30 分钟静默复查 + 前台恢复节流复查，单实例流水线避免重复下载。\n2. 后台自动预下载：纯 JS 热更新包自动通过热更新引擎下载；含原生改动的版本自动通过新增原生插件 ApkUpdater 下载完整 APK（默认 Gitee 优先，失败自动切镜像/GitHub）。\n3. 下载完成再提示：新增「新版本已下载好」弹窗，用户点击「立即安装 / 立即重启应用」即可覆盖升级（自动检测并引导未知来源安装权限，无需跳转浏览器重新下载），点击「稍后」本轮不再打扰。\n4. 本版含原生插件与安装权限更新，建议老版本下载完整 APK 覆盖安装一次（数据与登录状态完整保留）。",
+    "url":  "https://github.com/jingrongx/jingfangjia-ai-releases/releases/download/v1.9.18/dist.zip",
+    "apkUrl":  "https://gitee.com/xujingrong/jingfangjia-ai-releases/releases/download/v1.9.18/JingFangJia-AI-v1.9.18.apk",
+    "rollout":  100,
+    "minNative":  "1.9.18"
 }
