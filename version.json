@@ -1,8 +1,7 @@
 {
-  "version": "1.9.19",
-  "note": "1. 修复语音播报日期误读：优先将 2026-12-23 与 01:16 转为自然中文（“2026年12月23日 1点16分”），不再被范围符规则误读为“2026到12…”。\n2. 优化「用后体感」卡片排版：标题与“改反应”置顶两端对齐，4 个反馈按钮改为 4 等宽网格单行排满，手机端不再孤零零掉出“无效”。\n3. 优化消息底部操作栏：改为紧凑单行排布（flex-nowrap），追问、重试、朗读/暂停、复制、卡片在手机上整齐一线。\n4. 修复输入区「联网中」按钮右侧被遮挡：手机端收紧工具行间距与图标尺寸，“症状”/“附件”/“联网中”/话筒/发送全部完整清晰显示。",
-  "url": "https://github.com/jingrongx/jingfangjia-ai-releases/releases/download/v1.9.19/dist.zip",
-  "apkUrl": "https://gitee.com/xujingrong/jingfangjia-ai-releases/releases/download/v1.9.19/JingFangJia-AI-v1.9.19.apk",
-  "rollout": 100,
-  "minNative": "1.9.18"
+  "version": "1.9.22",
+  "note": "- 更新检测与下载（热更新包与完整 APK）严格只使用用户所选的单一线路（Gitee 或 GitHub），不再自动回退镜像或另一源\n- 修复设置页面「网络检测」按钮点击后长时间无结果的问题：新增 JS 硬超时兜底（4.5s）并支持各节点结果逐项实时刷新\n- 网络检测中明确标明数据存储服务（Supabase）当前走的是「代理」还是「直连」",
+  "url": "https://github.com/jingrongx/jingfangjia-ai-releases/releases/download/v1.9.22/dist.zip",
+  "apkUrl": "https://gitee.com/xujingrong/jingfangjia-ai-releases/releases/download/v1.9.22/JingFangJia-AI-v1.9.22.apk",
+  "rollout": 100
 }
